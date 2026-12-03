@@ -182,7 +182,7 @@
         </div>
 
         <div id="postsFeed">
-            <div style="text-align: center; padding: 30px; color: #65676b; font-weight: 600;"> جاري تحميل المنشورات انتظر قليلآ ...</div>
+            <div style="text-align: center; padding: 30px; color: #65676b; font-weight: 600;">جاري تحميل المنشورات انتظر قليلاً...</div>
         </div>
     </div>
 
@@ -1303,7 +1303,7 @@
         window.renderFeed = function() {
             let feed = document.getElementById('postsFeed');
             if (!window.posts || window.posts.length === 0) {
-                feed.innerHTML = `<div style="text-align: center; padding: 30px; color: #65676b; font-weight: 600;">لا توجد منشورات حالياً.</div>`;
+                feed.innerHTML = `<div style="text-align: center; padding: 30px; color: #65676b; font-weight: 600;">جاري تحميل المنشورات انتظر قليلاً...</div>`;
                 return;
             }
             let filteredPosts = window.posts.filter(p => {
